@@ -1,0 +1,104 @@
+/* Puray page ke liye basic styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    display: flex;
+    justify-content: center; /* Center horizontally */
+    align-items: center; /* Center vertically */
+    height: 100vh;
+    margin: 0;
+}
+
+/* Main wrapper jiske andar saaray section hain */
+.content {
+    background-color: white;
+    width: 350px; /* Width image jesi rakhi hai */
+    padding: 20px;
+    border-radius: 8px; /* Rounded corners */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* Light shadow */
+}
+
+/* Har aik naye section ki main styling */
+.section-box {
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    overflow: hidden; /* Headers ke corners rounded rakhne ke liye */
+}
+
+/* Headings ke liye common styling */
+.section-box h2 {
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin: 0;
+    font-size: 1.1rem;
+}
+
+/* 1. Product List Heading - Blue */
+.section-box:nth-of-type(1) h2 {
+    background-color: #216ba5;
+}
+
+/* 2. Shopping Cart Heading - Gray */
+.section-box:nth-of-type(2) h2 {
+    background-color: #6c757d;
+}
+
+/* 3. Order Summary Heading - Green */
+.section-box:nth-of-type(3) h2 {
+    background-color: #5c9e4c;
+}
+
+/* Items ke darmiyan spacing ke liye */
+.product-item, .cart-item, .summary-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 15px;
+}
+
+/* h4 tags (item names/prices) ki styling */
+h4 {
+    margin: 0;
+    font-weight: normal;
+    font-size: 0.95rem;
+}
+
+/* Horizontal line ki styling */
+hr {
+    border: 0;
+    border-top: 1px solid #eee;
+    margin: 0;
+}
+
+/* "Add to Cart" Button styling */
+button {
+    background-color: #216ba5; /* Blue */
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.8rem;
+    transition: background-color 0.3s ease;
+}
+
+/* Button ke hover effects */
+button:hover {
+    background-color: #1a5685;
+}
+
+/* Cart khali hone ka message */
+#empty-msg {
+    text-align: center;
+    color: #888;
+    font-style: italic;
+    padding: 15px;
+    margin: 0;
+}
+
+/* Total price ka text bara karne ke liye */
+#total-price {
+    font-weight: bold;
+}

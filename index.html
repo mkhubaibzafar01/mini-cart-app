@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>mini-cart-app</title>
+    <link rel="styleSheet" href="style.css">
+</head>
+<body>
+    <div class="content">
+        <div class="section-box">
+            <h2>Product List</h2>
+            <div class="product-item">
+                <h4>Milk - $2.00</h4>
+                <button onclick="addItem('Milk' , 2.00)">Add to Cart</button>
+            </div>
+            <hr>
+            <div class="product-item">
+                <h4>Bread - $1.50</h4>
+                <button onclick="addItem('Bread' , 1.50)">Add to Cart</button>  
+            </div>
+            <hr>
+            <div class="product-item">
+                <h4>Eggs - $3.00</h4>
+                <button onclick="addItem('Eggs' , 3.00)">Add to Cart</button>
+            </div>
+        </div>
+        <div class="section-box">
+            <h2>Shopping Cart</h2>
+            <div id="cart-list">
+                  <p id="empty-msg">Your Cart is empty</p>
+            </div>
+        </div>
+        <div class="section-box">
+            <h2>Order Summary</h2>
+            <h4>Subtotal: $<span id="subtotal">0.00</span></h4>
+            <h4>Total: <span style="font-size: 1.0rem;">$<span id="total-price">0.00</span></h4>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
